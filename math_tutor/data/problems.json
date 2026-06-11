@@ -1,0 +1,128 @@
+[
+  {
+    "id": "train_distance",
+    "category": "rate_distance",
+    "text": "A train travels at a constant speed of 60 miles per hour for 3.5 hours. How many miles does it travel?",
+    "answer": 210.0,
+    "unit": "miles"
+  },
+  {
+    "id": "rectangle_area",
+    "category": "geometry",
+    "text": "A rectangle has a length of 12 cm and a width of 7 cm. What is its area in square centimeters?",
+    "answer": 84.0,
+    "unit": "square centimeters"
+  },
+  {
+    "id": "circle_area",
+    "category": "geometry",
+    "text": "A circular pond has a radius of 5 meters. What is its area, rounded to two decimal places? Use pi = 3.14159.",
+    "answer": 78.54,
+    "unit": "square meters"
+  },
+  {
+    "id": "apples_share",
+    "category": "fractions",
+    "text": "Sarah has 24 apples. She gives one-third of them to her brother and one-quarter of the original amount to her cousin. How many apples does she have left?",
+    "answer": 10.0,
+    "unit": "apples"
+  },
+  {
+    "id": "shirt_discount",
+    "category": "percentage",
+    "text": "A shirt originally costs $40. It is on sale for 25% off. After applying a $5 coupon to the discounted price, what is the final price in dollars?",
+    "answer": 25.0,
+    "unit": "dollars"
+  },
+  {
+    "id": "consecutive_evens",
+    "category": "algebra",
+    "text": "The sum of three consecutive even integers is 84. What is the smallest of the three integers?",
+    "answer": 26.0,
+    "unit": ""
+  },
+  {
+    "id": "pythagorean",
+    "category": "geometry",
+    "text": "A right triangle has legs of length 9 and 12. What is the length of the hypotenuse?",
+    "answer": 15.0,
+    "unit": ""
+  },
+  {
+    "id": "two_cars_perpendicular",
+    "category": "rate_distance",
+    "text": "Two cars leave the same point at the same time. One drives due north at 40 miles per hour. The other drives due east at 30 miles per hour. After 2 hours, how many miles apart are they?",
+    "answer": 100.0,
+    "unit": "miles"
+  },
+  {
+    "id": "simple_interest",
+    "category": "percentage",
+    "text": "You deposit $2000 into an account earning 4% simple interest per year. How much money is in the account after 3 years?",
+    "answer": 2240.0,
+    "unit": "dollars"
+  },
+  {
+    "id": "average_speed",
+    "category": "rate_distance",
+    "text": "A driver covers 120 miles in 2 hours, then 180 miles in 3 hours. What is the average speed over the entire trip in miles per hour?",
+    "answer": 60.0,
+    "unit": "miles per hour"
+  },
+  {
+    "id": "ratio_mix",
+    "category": "ratio",
+    "text": "A recipe uses flour and sugar in a ratio of 5 to 2. If a baker uses 30 cups of flour, how many cups of sugar are needed?",
+    "answer": 12.0,
+    "unit": "cups"
+  },
+  {
+    "id": "age_problem",
+    "category": "algebra",
+    "text": "Anna is currently three times as old as her brother Ben. In 8 years, she will be twice as old as Ben. How old is Anna now?",
+    "answer": 24.0,
+    "unit": "years"
+  },
+  {
+    "id": "marbles_left",
+    "category": "arithmetic",
+    "text": "A jar contains 240 marbles. 35% are red, 25% are blue, and the rest are green. How many green marbles are in the jar?",
+    "answer": 96.0,
+    "unit": "marbles"
+  },
+  {
+    "id": "tank_fill",
+    "category": "rates",
+    "text": "Pipe A can fill a tank in 6 hours. Pipe B can fill the same tank in 12 hours. If both pipes are opened at the same time, how many hours will it take to fill the tank?",
+    "answer": 4.0,
+    "unit": "hours"
+  },
+  {
+    "id": "triangle_area",
+    "category": "geometry",
+    "text": "A triangle has a base of 14 inches and a height of 9 inches. What is its area in square inches?",
+    "answer": 63.0,
+    "unit": "square inches"
+  },
+  {
+    "id": "cube_volume",
+    "category": "geometry",
+    "text": "A cube has edges of length 4 cm. What is its volume in cubic centimeters?",
+    "answer": 64.0,
+    "unit": "cubic centimeters"
+  },
+  {
+    "id": "ticket_revenue",
+    "category": "arithmetic",
+    "text": "A theater sold 320 adult tickets at $12 each and 180 child tickets at $7 each. What was the total revenue in dollars?",
+    "answer": 5100.0,
+    "unit": "dollars"
+  },
+  {
+    "id": "percent_change",
+    "category": "percentage",
+    "text": "A stock's price rose from $80 to $100. What is the percent increase, rounded to one decimal place?",
+    "answer": 25.0,
+    "unit": "percent"
+  }
+]
